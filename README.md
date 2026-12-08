@@ -5,8 +5,9 @@
 Demo at: https://dkaraush.github.io/tinyasr/web/
 
 - Small multilingual [models](#models), benchmarked on FLEURS and Common Voice.
-- RNN-T and TDT transducers, stateless or LSTM-hybrid decoders; greedy or beam search (width 4 by default).
 - Punctuation, capitalization and word timestamps.
+- Divides long text (>300 characters) into paragraphs using small 700KB `tinypar` model.
+- RNN-T and TDT transducers, stateless or LSTM-hybrid decoders; greedy or beam search (width 4 by default).
 - Live streaming with re-decodes of the open sentence, or a full-context pass over a finished recording.
 - Built-in Silero VAD and end-of-turn head.
 - SIMD on ARM (`i8mm`, `dotprod`, plain NEON), x86_64 (AVX-512 VNNI, AVX-VNNI, AVX2 or AVX), and WASM (SIMD128; relaxed SIMD); int4 weights stay int4 in memory (~46 MB loaded for a 38 MB model).
