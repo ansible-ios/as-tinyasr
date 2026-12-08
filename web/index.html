@@ -258,6 +258,8 @@ const MODELS = [
   { file: "ko.tzf", name: "Korean", langs: ["ko"], mb: 36.0 },
   // Vietnamese (TZF7, tinyasr 9: Zapformer c6 NO LSTM, full diacritics + native English code-switching + ITN)
   { file: "vi.tzf", name: "Vietnamese", langs: ["vi"], mb: 35.1 },
+  // Germanic (TZF7, tinyasr 9: Zapformer c6 NO LSTM, dual Norwegian Bokmål/Nynorsk + strict diacritic isolation + native English CS)
+  { file: "nl-sv-no-da-is-af.tzf", name: "Dutch, Swedish, Norwegian, Danish, Icelandic, Afrikaans", langs: ["nl", "sv", "no-Bokmål", "no-Nynorsk", "da", "is", "af"], mb: 36.5 },
 ];
 // fetches name.gz, or name itself when there's no .gz
 async function fetchModelFile(name) {
@@ -287,7 +289,11 @@ const MODEL_OF = { en: 0, ru: 0, uk: 0, es: 1, it: 1, pt: 1, uz: 2, fa: 3, km: 4
   pl: MODELS.findIndex(m => m.file === "pl-cs-sk.tzf"), cs: MODELS.findIndex(m => m.file === "pl-cs-sk.tzf"), sk: MODELS.findIndex(m => m.file === "pl-cs-sk.tzf"),
   bg: MODELS.findIndex(m => m.file === "bg-sr-hr-bs-sl-mk.tzf"), sr: MODELS.findIndex(m => m.file === "bg-sr-hr-bs-sl-mk.tzf"), hr: MODELS.findIndex(m => m.file === "bg-sr-hr-bs-sl-mk.tzf"),
   bs: MODELS.findIndex(m => m.file === "bg-sr-hr-bs-sl-mk.tzf"), sl: MODELS.findIndex(m => m.file === "bg-sr-hr-bs-sl-mk.tzf"), mk: MODELS.findIndex(m => m.file === "bg-sr-hr-bs-sl-mk.tzf"),
-  ko: MODELS.findIndex(m => m.file === "ko.tzf"), vi: MODELS.findIndex(m => m.file === "vi.tzf") };
+  ko: MODELS.findIndex(m => m.file === "ko.tzf"), vi: MODELS.findIndex(m => m.file === "vi.tzf"),
+  nl: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf"), sv: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf"),
+  no: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf"), nn: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf"),
+  da: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf"), is: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf"),
+  af: MODELS.findIndex(m => m.file === "nl-sv-no-da-is-af.tzf") };
 // tinylid runs once the speech heard so far (pauses not counted) is this long; its top language counts when this sure.
 // Later checks hear more and can still correct an earlier verdict (a short window is often unsure or wrong).
 const LID_AT = [[1, 0.85], [2, 0.75], [5, 0.6], [10, 0.6], [20, 0.6]];

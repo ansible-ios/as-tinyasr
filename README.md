@@ -62,6 +62,13 @@ WER %, second pass (beam 4) / streaming (greedy)
 |  |  | Macedonian | 6.08 / 7.95 | 6.12 / 9.21 |
 | `ko` (66M) | 36.0 MiB | Korean (CER) | 5.63 / 6.82 | 5.49 / 7.43 |
 | `vi` (66M) | 35.1 MiB | Vietnamese | 6.93 / 9.82 | 5.54 / 10.24 |
+| `nl-sv-no-da-is-af` (70M) | 36.5 MiB | Dutch | 11.40 / 19.45 | 7.27 / 20.18 |
+|  |  | Swedish | 14.33 / 24.03 | 11.64 / 24.07 |
+|  |  | Norwegian (Bokmål) | 8.94 / 14.69 | 19.74 / 42.70 |
+|  |  | Norwegian (Nynorsk) | — | 27.23 / 48.17 |
+|  |  | Danish | 17.17 / 27.66 | 18.01 / 30.50 |
+|  |  | Icelandic | 10.07 / 21.59 | – |
+|  |  | Afrikaans | 18.81 / 30.79 | – |
 
 ### License
 
